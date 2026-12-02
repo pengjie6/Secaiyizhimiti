@@ -1,0 +1,13 @@
+<linker>
+  <!--
+    DOTween 在初始化时通过反射加载 Modules 系统：
+      DG.Tweening.DOTweenModuleUtils.Init()
+    Modules 的源码位于 Assets/Plugins/Demigiant/DOTween/Modules/，编译进 Assembly-CSharp-firstpass。
+    IL2CPP 构建时若这些类型被代码剥离（或类名被混淆），运行时会报：
+      DOTWEEN ► Couldn't load Modules system
+    这里把它们完整保留，避免 WebGL/IL2CPP 构建后功能异常。
+  -->
+  <assembly fullname="DOTween" preserve="all" />
+  <assembly fullname="DOTweenPro" preserve="all" />
+  <assembly fullname="Assembly-CSharp-firstpass" preserve="all" />
+</linker>

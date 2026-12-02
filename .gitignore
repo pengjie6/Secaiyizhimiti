@@ -1,0 +1,56 @@
+# ===== Unity 标准忽略 =====
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Unity 自动生成的工程文件
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.apk
+*.aab
+*.unitypackage
+*.app
+.vs/
+.vscode/
+.idea/
+*.bak
+*.tmp
+sysinfo.txt
+crashlytics-build.properties
+
+# 构建导出目录（抖音小游戏 / WebGL 产物）
+/tt-minigame/
+[Bb]uild[Mm]ini[Gg]ame/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 工作区临时数据（保留 memory / tools）
+/.workbuddy/backup/
+/.workbuddy/theme/
+/.workbuddy/recover/
+
+# 签名文件（私钥，勿上传）
+Assets/*.keystore
+Assets/*.jks
+Assets/*.keystore.meta
+Assets/*.jks.meta
